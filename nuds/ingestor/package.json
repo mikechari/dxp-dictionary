@@ -1,0 +1,9 @@
+{
+  "name": "nuds-ingestor",
+  "version": "1.0.0",
+  "description": "Ingests NuDS dictionary markdown files into the nuds-platform knowledge base",
+  "scripts": {
+    "ingest": "node ingest.js",
+    "ingest:dry-run": "node ingest.js --dry-run"
+  }
+}
